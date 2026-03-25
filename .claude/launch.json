@@ -1,0 +1,18 @@
+{
+  "instructions": [
+    {
+      "file": ".env.local",
+      "action": "create_from_template",
+      "template": ".env.example",
+      "description": "Copy environment template for local development"
+    },
+    {
+      "command": "npm install",
+      "description": "Install dependencies for all workspaces"
+    },
+    {
+      "command": "npm run dev:site",
+      "description": "Start local development server at http://localhost:3000"
+    }
+  ]
+}

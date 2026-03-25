@@ -1,0 +1,28 @@
+{
+  "name": "kadima-marketing",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "npm@10",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:site": "npm run dev --workspace=apps/site",
+    "build:site": "npm run build --workspace=apps/site",
+    "sst:dev:site": "npm run sst:dev --workspace=apps/site --",
+    "sst:build:site": "npm run sst:build --workspace=apps/site --",
+    "sst:deploy:site": "npm run sst:deploy --workspace=apps/site --",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
